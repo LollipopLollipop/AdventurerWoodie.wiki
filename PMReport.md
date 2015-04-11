@@ -85,4 +85,4 @@ DONE:
 4: delete un-necessary classes in xcode (ccb files that do not need much code customization) for clean code purposes
 TODO:
 1: drawing order is not proper
-2: How to implement tool holding and drowning precisely???? 
+2: How to implement tool holding and drowning precisely???? (how to detect if hero is stepping on the tool?)
