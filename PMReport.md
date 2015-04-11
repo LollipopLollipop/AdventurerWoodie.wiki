@@ -79,8 +79,9 @@ TODO:
 
 Apr10:
 DONE: 
-1. reimplement level mechanism: add level and levelsetting classes
-2. fix bugs for restart problems
-3. fix bugs for tools holding hero
+1: reimplement level mechanism: add level and levelsetting classes
+2: fix bugs for restart problems
+3: fix bugs for tools holding hero (not actually)
 TODO:
-1. drawing order is not proper
+1: drawing order is not proper
+2: How to implement tool holding and drowning precisely???? 
