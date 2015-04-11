@@ -83,7 +83,8 @@ DONE:
 2: fix bugs for restart problems
 3: fix bugs for tools holding hero (not actually)
 4: delete un-necessary classes in xcode (ccb files that do not need much code customization) for clean code purposes
-5: more natural tool eaten by enemy particle effect added
+5: more natural tool eaten, enemy killed and hero drown particle effects added
 6: detect tool holding and drowning more precise 
 TODO:
 1: drawing order is not proper
+2: more comprehensive error checking
