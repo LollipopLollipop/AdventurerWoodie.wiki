@@ -74,3 +74,12 @@ TODO:
 5: double check prev wood update
 6: why hero would fall even on top of wood
 7: fix problems with wood falling 
+
+
+
+Apr10:
+DONE: 
+reimplement level mechanism: add level and levelsetting classes
+
+TODO:
+1. drawing order is not proper
