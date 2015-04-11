@@ -79,7 +79,7 @@ TODO:
 
 Apr10:
 DONE: 
-reimplement level mechanism: add level and levelsetting classes
-
+1. reimplement level mechanism: add level and levelsetting classes
+2. fix bugs for restart problems
 TODO:
 1. drawing order is not proper
