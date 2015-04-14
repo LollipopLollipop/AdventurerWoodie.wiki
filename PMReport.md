@@ -88,3 +88,8 @@ DONE:
 TODO:
 1: drawing order is not proper
 2: more comprehensive error checking
+
+
+Apr13:
+DONE:
+1: fix problems about drawing order
