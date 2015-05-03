@@ -93,3 +93,30 @@ TODO:
 Apr13:
 DONE:
 1: fix problems about drawing order
+2: collect game assess for different levels
+3: setting level parameters for different levels 
+
+
+Apr15：
+DONE：
+1：add functionalities of pausing/resuming 
+2：add functionalities of tips window showing game instructions 
+3：add functionality of facebook sharing 
+
+Apr22:
+DONE:
+1: add alert window when game over (killed, drowned or passed)
+2: add audio sounds to improve UI 
+
+
+Apr25:
+DONE:
+1: add functionality of jumping 
+2: add functionality of station spawning 
+
+
+Apr30:
+Done:
+1: polish graphical UI
+2: re-examine game architecture for efficient management 
+3: re-examing game mechanics code to avoid computation overhead 
