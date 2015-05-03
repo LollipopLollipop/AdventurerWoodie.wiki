@@ -99,23 +99,23 @@ DONE:
 
 Apr15：
 DONE：
-1：add buttons "pause" and "resume" 
-2：add functionalities of tips window showing game instructions 
+1：add buttons "pause" and "resume" to control the game proceeding status
+2：add tips window (showing game instructions) on main welcome page
 3：add functionality of facebook sharing 
 
 Apr22:
 DONE:
-1: add alert window when game over (killed, drowned or passed)
-2: add audio sounds to improve UI 
+1: add alert window when game over: three different scenarios: goal passed, goal not passed and killed by enemy, goal not passed and drowned
+2: add audio sounds (wood placed blop, drowning, hurt, whistle, enemy stabbed)to improve UX 
 
 
-Apr25:
+Apr27:
 DONE:
-1: add functionality of jumping 
-2: add functionality of station spawning 
+1: add functionality of woodie jumping: use ccactionjumpto and show jumping animation (additional timeline) during the action, revert back when finish
+2: add functionality of station spawning: such that Mr.Woodie can jump to 
 
 
-Apr30:
+May1:
 Done:
 1: polish graphical UI
 2: re-examine game architecture for efficient management 
