@@ -99,7 +99,7 @@ DONE:
 
 Apr15：
 DONE：
-1：add functionalities of pausing/resuming 
+1：add buttons "pause" and "resume" 
 2：add functionalities of tips window showing game instructions 
 3：add functionality of facebook sharing 
 
