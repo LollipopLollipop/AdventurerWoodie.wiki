@@ -1,5 +1,10 @@
 # PM checkpoints & feedbacks
 
+## March
+
+1. basic functionality seems clear now
+2. the shark can eat timber, adding one more challenge to the game
+
 ## April
 
 1. Most of the logics are done, now what's left is fine adjustment of UI interactions and adding more levels
